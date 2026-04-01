@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Animal Dictionary</string>
+    <string name="search_hint">Search animals...</string>
+    <string name="select_an_animal">Select an animal</string>
+    <string name="detail_placeholder">Tap any animal card on the left to see\nits full profile here.</string>
+    <string name="back_desc">Back</string>
+</resources>
