@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AnimalDictionary" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#66BB99</item>
+        <item name="colorPrimaryVariant">#1D9E75</item>
+    </style>
+
+    <style name="Theme.AnimalDictionary" parent="Base.Theme.AnimalDictionary" />
+
+    <style name="WhiteSearchViewText" parent="Widget.AppCompat.SearchView">
+        <item name="android:editTextColor">#FFFFFF</item>
+        <item name="android:textColorHint">#DDDDDD</item>
+    </style>
+</resources>
